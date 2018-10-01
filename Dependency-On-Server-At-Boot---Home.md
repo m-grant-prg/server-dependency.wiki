@@ -1,5 +1,5 @@
 --------
-Contents
+# Contents
 ========
 
 1 ... Project Description
@@ -13,7 +13,7 @@ Contents
 
 
 -------------------------
-1 ... Project Description
+# 1 ... Project Description
 =========================
 
 This project enables you to test whether a server is contactable during boot and
@@ -84,17 +84,18 @@ Archive (PPA). If you add this PPA to your software sources then you can easily
 install, update and remove the package.
 
 To view the details of this PPA please follow the link below:-
-	https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils
+* 	https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils
+
 
 To add this PPA to your system please type the following:-
-	sudo add-apt-repository ppa:m-grant-prg/utils
-	sudo apt-get update
+* 	sudo add-apt-repository ppa:m-grant-prg/utils
+*  	sudo apt-get update
 
 To install this script on your system for use please type the following:-
-	sudo apt-get update
-	sudo apt-get install server-dependency
-	After installation please follow section "2 ... AutoTools (configure
-	and make) Installation" from item (g) onwards.
+*  	sudo apt-get update
+*  	sudo apt-get install server-dependency
+*  	After installation please follow section "2 ... AutoTools (configure
+ 	and make) Installation" from item (g) onwards.
 
 To uninstall this package at any time please type:-
 	sudo apt-get remove server-dependency
