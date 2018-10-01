@@ -1,5 +1,5 @@
 --------
-# Contents
+Contents
 ========
 
 1 ... Project Description
@@ -13,7 +13,7 @@
 
 
 -------------------------
-# 1 ... Project Description
+1 ... Project Description
 =========================
 
 This project enables you to test whether a server is contactable during boot and
