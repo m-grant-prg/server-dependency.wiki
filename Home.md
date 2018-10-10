@@ -111,8 +111,8 @@ Debian and Raspbian packages can be installed from a repository hosted at Bintra
 
 To add this repository to your system please type the following:-
 * 	sudo apt-get install software-properties-common apt-transport-https
-* 	sudo add-apt-repository 'deb https://dl.bintray.com/mggrantprg/utils stretch stable'
-*  	sudo wget -qO - https://bintray.com/user/downloadSubjectPublicKey?username=mgrantprg | sudo apt-key add -
+* 	sudo add-apt-repository 'deb https://dl.bintray.com/mgrantprg/utils stretch stable'
+*  	wget -qO - https://bintray.com/user/downloadSubjectPublicKey?username=mgrantprg | sudo apt-key add -
 *  	sudo apt-get update
 
 To install this script on your system for use please type the following:-
