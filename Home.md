@@ -101,7 +101,7 @@ To install this script on your system for use please type the following:-
  	and make) Installation" from item (g) onwards.
 
 To uninstall this package at any time please type:-
-	sudo apt-get remove server-dependency
+* 	sudo apt-get remove server-dependency
 
 
 --------------------------------------
@@ -122,4 +122,4 @@ To install this script on your system for use please type the following:-
  	and make) Installation" from item (g) onwards.
 
 To uninstall this package at any time please type:-
-	sudo apt-get remove server-dependency
+* 	sudo apt-get remove server-dependency
