@@ -90,6 +90,7 @@ To view the details of this PPA please follow the link below:-
 
 
 To add this PPA to your system please type the following:-
+* 	sudo apt-get install software-properties-common
 * 	sudo add-apt-repository ppa:m-grant-prg/utils
 *  	sudo apt-get update
 
