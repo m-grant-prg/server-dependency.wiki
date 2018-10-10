@@ -107,9 +107,19 @@ To uninstall this package at any time please type:-
 --------------------------------------
 4 ... Debian and Raspbian Installation
 ======================================
-Debian and Raspbian '.deb' packages can be downloaded from:-
-	https://github.com/m-grant-prg/server-dependency/releases
+Debian and Raspbian packages can be installed from a repository hosted at Bintray:-
 
-They can then be installed using a utility such as GDebi which is available in
-the standard repos. After installation please follow section "2 ... AutoTools
-(configure and make) Installation" from item (g) onwards.
+To add this repository to your system please type the following:-
+* 	sudo apt-get install software-properties-common apt-transport-https
+* 	sudo add-apt-repository 'deb https://dl.bintray.com/mggrantprg/utils stretch stable'
+*  	sudo wget -qO - https://bintray.com/user/downloadSubjectPublicKey?username=mgrantprg | sudo apt-key add -
+*  	sudo apt-get update
+
+To install this script on your system for use please type the following:-
+*  	sudo apt-get update
+*  	sudo apt-get install server-dependency
+*  	After installation please follow section "2 ... AutoTools (configure
+ 	and make) Installation" from item (g) onwards.
+
+To uninstall this package at any time please type:-
+	sudo apt-get remove server-dependency
