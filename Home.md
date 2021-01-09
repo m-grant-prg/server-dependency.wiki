@@ -28,3 +28,8 @@ available and otherwise do nothing.
 Actual example files are available in the source tree in src/conf/etc and
 installed by the project in $docdir (often /usr/share/doc/server-dependency or
 /usr/local/share/doc/server-dependency).
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://techmiscellany.tech.blog
