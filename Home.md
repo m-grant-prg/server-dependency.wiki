@@ -32,4 +32,4 @@ installed by the project in $docdir (often /usr/share/doc/server-dependency or
 Blog
 ----
 Occasionally useful blogs about my projects and development and packaging environments can be found at:
-https://techmiscellany.tech.blog
+https://swbitsnpieces.blogspot.com
